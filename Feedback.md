@@ -13,3 +13,17 @@ Verschillende foto's gebruiken, omdat we nu alleen hetzelfde huis hebben gebruik
 Hetzelfde sterren gebruiken.
 
 ## De derde feedback van Funda:
+
+Het design is mooi en we zijn op een goede weg.
+1. Goed dat we in aparte pagina's werken, daarna kunnen we wat wij hebben gedaan aan elkaar linken.
+2. De lijsten samenvoegen is een mooie idee.
+3. Bij mobile versie de foto's wat groter maken.
+4. EEn menu gebruiken (Linker of Rechter kant)
+
+## Voor volgende keer:
+
+1. Makelaar toevoegen
+2. menu voor de eerste pagina maken
+3. Rating toevoegen met SHARE
+4. Dark mode
+5. Misschien lijsten verdelen afhankelijk van plaats.
