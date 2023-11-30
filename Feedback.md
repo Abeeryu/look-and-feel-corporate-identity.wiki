@@ -23,7 +23,7 @@ Het design is mooi en we zijn op de goede weg.
 1. Goed dat we in aparte pagina's werken, daarna kunnen we wat wij de pagina's samenvoegen.
 2. De lijsten samenvoegen is een mooie idee.
 3. Bij mobile versie de foto's wat groter maken.
-4. EEn menu gebruiken (Linker of Rechter kant).
+4. Een menu gebruiken (Linker of Rechter kant).
 5. Border radius mag blijven (We hoeven ons niet helemaal aan de brand guide van Funda te houden)
 
 ## Voor volgende keer:
