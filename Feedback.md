@@ -37,7 +37,5 @@ Het design is mooi en we zijn op de goede weg.
 ### Algemene feedback
 
 De website testen op toegankelijkheid en dit bij houden en aanpassen.
-
 De snelheid testen en aanpassen en bijhouden (rapport).
-
 Als wij feedback nodig hebben kunnen we dat vragen.
